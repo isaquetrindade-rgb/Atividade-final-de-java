@@ -1,7 +1,7 @@
 # Atividade-final-de-java
 Aluno isaque , turma do karut , noturno
 
-******RF01 – Cadastro de produtos: O sistema deve permitir cadastrar produtos com nome, código, descrição, preço e quantidade em estoque.******
+******RF01 – Cadastro de produtos: O sistema deve permitir cadastrar produtos com nome, código, descrição, preço e quantidade em estoque.
 
 ******RF02 – Consulta de produtos: O sistema deve permitir visualizar a lista de produtos cadastrados e consultar suas informações.
 
