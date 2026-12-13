@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvTituloMovimentacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Movimentação de Estoque"
+        android:textSize="22sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvInfoProduto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Produto: - | Estoque atual: 0"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/etQtdMovimentacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Quantidade a movimentar"
+        android:inputType="number"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnConfirmarEntrada"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar Entrada"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnConfirmarSaida"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar Saída"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnVoltarMovimentacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voltar" />
+
+</LinearLayout>
